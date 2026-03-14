@@ -1,0 +1,29 @@
+/* Custom smooth scroll behavior */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom selection color to match brandGold */
+::selection {
+  background-color: #D4AF37;
+  color: white;
+}
+
+/* Subtle glow effect for the cards on hover */
+.dark .group:hover {
+  box-shadow: 0 0 30px rgba(212, 175, 55, 0.15);
+}
+
+/* Scrollbar styling to match the professional UI */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-gray-100 dark:bg-slate-800;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D4AF37;
+  border-radius: 4px;
+}
